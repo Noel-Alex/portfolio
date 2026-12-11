@@ -33,8 +33,12 @@ jobs:
           pdftotext -layout "$pdf" /tmp/resume.txt
           grep -Fq 'moddedMC-rust' /tmp/resume.txt
           grep -Fq 'Noel Alex Samuel' /tmp/resume.txt
+          grep -Fiq 'technical skills' /tmp/resume.txt
+          grep -Fiq 'Certification' /tmp/resume.txt
           test "$(pdfinfo "$pdf" | awk '/^Pages:/ { print $2 }')" = 1
-          echo 'Verified one page, name and new moddedMC-rust entry.'
+          pdftoppm -f 1 -l 1 -r 100 -jpeg -jpegopt quality=65 "$pdf" /tmp/resume-preview
+          echo 'Verified one page, name, new moddedMC-rust entry and final section.'
+          echo "RESUME_PREVIEW_BASE64=$(base64 -w0 /tmp/resume-preview-1.jpg)"
           git diff --stat -- "$pdf"
       - name: Commit only the regenerated PDF and remove one-off workflow
         shell: bash
