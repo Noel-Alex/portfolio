@@ -192,6 +192,7 @@ function Home() {
           <a href={me.github} target="_blank" rel="noreferrer">GitHub</a>
           <a href={me.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
           <a href={me.resume} target="_blank" rel="noreferrer" onClick={resumeClick('footer')}>Résumé (PDF)</a>
+          <a href={me.academicCv} target="_blank" rel="noreferrer">Academic CV (PDF)</a>
           <Go to={{ screen: 'title' }}>Walk the island in 3D</Go>
         </p>
         <p className="footer-fine">Anonymous analytics (PostHog) help me improve this site. Minecraft fan art; not affiliated with Mojang or Microsoft.</p>

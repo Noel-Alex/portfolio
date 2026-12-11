@@ -54,7 +54,7 @@ export const cases: Case[] = [
     headline: ['64.7%', 'of phishing reports weren’t phishing pages'],
     lede: 'A detector trained on Arachne’s captures. The most important result came before any model: when you actually fetch a URL that a feed calls phishing, most of the time you get something else.',
     stack: ['Python', 'PyTorch', 'Graph neural networks', 'Evaluation design', 'Arachne'],
-    sealed: 'The methods are part of a patent filing I’m preparing, so this page shows results, not how they were reached.',
+    sealed: 'VIT’s IPR cell found the method patentable in a November 2026 search report, and the patent application is to be filed through VIT, so this page shows results, not how they were reached.',
     limits: 'The audited test set is about 1,200 pages, so intervals are wide, and the detector hasn’t been validated on fresh incoming traffic yet.',
     links: [],
   },

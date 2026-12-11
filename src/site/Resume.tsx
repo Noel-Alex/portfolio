@@ -21,11 +21,14 @@ const projects: Item[] = [
   },
   {
     name: 'Arachne', tag: 'Configurable, high-performance web crawler in Rust', when: '2025–26',
-    points: ['Built site, sitemap, list and forensic-capture crawling on NATS JetStream with SQLite and content-addressed storage, headless-Chrome rendering, SSRF-checked redirects and volunteer workers over Tailscale; collected 181,755 live captures.'],
+    points: ['Built site, sitemap, list and forensic-capture crawling on NATS JetStream with SQLite and content-addressed storage, headless-Chrome rendering, SSRF-checked redirects and volunteer workers over Tailscale; an October 2026 snapshot counted 383,652 captures.'],
   },
   {
     name: 'PhishGCN', tag: 'Phishing detection and label-quality research', when: '2026',
-    points: ['Found 64.7% of phishing-reported live captures were stand-ins, not phishing pages; graph models trained with label-quality controls reached 0.724 PR-AUC (0.847 ROC-AUC) on 1,196 human-audited captures versus 0.614 on feed labels, under site/kit-disjoint evaluation.'],
+    points: [
+      'Found that in a one-week October 2026 corpus, 51% of successful captures of phishing-reported URLs were stand-ins, not phishing pages; a provenance-aware model reached 0.724 PR-AUC (0.847 ROC-AUC) on 1,196 human-audited captures.',
+      'VIT’s IPR cell issued a favourable patentability search report on the capture-and-training method (Nov 2026), ahead of a patent application through VIT.',
+    ],
   },
   {
     name: 'PolySafe / Vergil', tag: 'Reliable drug-interaction ML', when: '2026',
@@ -54,6 +57,7 @@ export function Resume() {
       <nav className="resume-tools" aria-label="Résumé">
         <Go to={{ screen: 'home' }}>← Portfolio</Go>
         <a className="btn btn--primary" href={me.resume} download>Download PDF</a>
+        <a className="btn" href={me.academicCv} target="_blank" rel="noreferrer">Academic CV (PDF)</a>
       </nav>
       <article className="resume">
         <header>

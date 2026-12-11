@@ -11,6 +11,7 @@ export const me = {
   site: 'https://noel-alex.github.io/portfolio/',
   talk: 'https://www.youtube.com/watch?v=SGLh-A3z4yI',
   resume: `${import.meta.env.BASE_URL}Noel-Alex-Resume.pdf`,
+  academicCv: `${import.meta.env.BASE_URL}Noel-Alex-Academic-CV.pdf`,
   location: 'Vellore, India · grew up in Riyadh',
 }
 
