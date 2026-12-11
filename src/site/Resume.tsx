@@ -20,6 +20,10 @@ const projects: Item[] = [
     ],
   },
   {
+    name: 'moddedMC-rust', tag: 'Modded Minecraft on a Rust server (open source, team project)', when: '2026',
+    points: ['Core contributor with about 2,400 of roughly 9,900 commits since November 2026, mainly porting Create, Refined Storage, Quark and Railways from Java to Rust; the team’s server restarts in 1.5 s with 32 mods (vanilla 8.22 s with none) and uses 671 MB exploring (vanilla 1.69 GB).'],
+  },
+  {
     name: 'Arachne', tag: 'Configurable, high-performance web crawler in Rust', when: '2025–26',
     points: ['Built site, sitemap, list and forensic-capture crawling on NATS JetStream with SQLite and content-addressed storage, headless-Chrome rendering, SSRF-checked redirects and volunteer workers over Tailscale; an October 2026 snapshot counted 383,652 captures.'],
   },
