@@ -85,7 +85,7 @@ export const projects: Project[] = [
     lede: 'A phishing-page detector trained on Arachne’s captures. The biggest finding came before any model: most pages reported as phishing aren’t phishing pages by the time anyone looks.',
     body: [
       'A feed says a URL is phishing; the page you fetch is often a takedown notice, a parked domain or a redirect. Train on those labels and the model learns the wrong thing, so I measured how wrong they are and trained around it.',
-      'The methods are part of a patent filing I’m preparing, so this page sticks to results.',
+      'VIT’s IPR cell found the method patentable in a November 2026 search report, and the patent application is to be filed through VIT, so this page sticks to results.',
     ],
     stats: [
       { value: '64.7%', label: 'of phishing-reported live captures were stand-ins, not phishing pages' },
