@@ -16,7 +16,7 @@ const projects: Item[] = [
     name: 'Stretchy + HALO', tag: 'Evidence-grounded AI platform and embedding research', when: '2025–26',
     points: [
       'Led R&D on a fault-tolerant Python/Rust pipeline spanning document extraction, PostgreSQL orchestration, Qdrant retrieval and provenance-aware processing.',
-      'Inventoried 862,917 files (130.26 GB) with zero scan errors via resumable bounded-memory scanning (~147 MiB near 747K files); HALO cut encoder-token input ~5.1× on 2,536 real edits versus a late-chunking baseline.',
+      'Extracted text from all 862,911 PDFs in a 130 GB archive with zero errors and built 13,993,889 contextual vectors in 22.5 hours on one laptop; the target document ranked in the top ten for 83.9% of 10,522 held-out searches. HALO cut encoder-input tokens 5.1× on 2,536 real Wikipedia edits versus global late chunking.',
     ],
   },
   {
@@ -30,7 +30,7 @@ const projects: Item[] = [
   {
     name: 'PhishGCN', tag: 'Phishing detection and label-quality research', when: '2026',
     points: [
-      'Found that in a one-week October 2026 corpus, 51% of successful captures of phishing-reported URLs were stand-ins, not phishing pages; a provenance-aware model reached 0.724 PR-AUC (0.847 ROC-AUC) on 1,196 human-audited captures.',
+      'Found that in one October 2026 week, 51% of successful captures of reported phishing URLs showed no phishing page; on 1,196 hand-audited captures, raised PR-AUC from 0.614 (trained on verified feed labels only) to 0.724 and cut false alarms on 945 legitimate pages from 67 to 40.',
       'VIT’s IPR cell issued a favourable patentability search report on the capture-and-training method (Nov 2026), ahead of a patent application through VIT.',
     ],
   },

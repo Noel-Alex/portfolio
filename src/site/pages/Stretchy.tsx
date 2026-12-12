@@ -56,7 +56,7 @@ function Tokens() {
 }
 
 const RUNS: { n: number; d?: number; unit: string; what: string; sub: string }[] = [
-  { n: 862917, unit: 'files', what: 'Inventoried', sub: '130.26 GB, source never copied, zero read errors' },
+  { n: 862911, unit: 'PDFs', what: 'Full run', sub: '130 GB, 13,993,889 vectors in 22.5 h, zero errors' },
   { n: 13307, unit: 'pages', what: 'Document pilot', sub: '2,000 PDFs, zero native parse errors' },
   { n: 288, unit: 'units / s', what: 'Dense retrieval', sub: 'embedded at 2.25 GiB peak VRAM' },
   { n: 147, unit: 'MiB', what: 'Bounded memory', sub: 'resident while scanning near 747K files, resumable' },
