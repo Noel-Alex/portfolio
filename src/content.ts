@@ -42,7 +42,7 @@ export const projects: Project[] = [
       'I’m building it alone. The source and design stay private for now, so this page sticks to measured results.',
     ],
     stats: [
-      { value: '862,917', label: 'files inventoried in one run, 130.26 GB, without copying the source and with zero read errors' },
+      { value: '862,911', label: 'PDFs in a 130 GB archive processed in one 22.5-hour run on one laptop, with zero errors and 13,993,889 vectors' },
       { value: '288 /s', label: 'units embedded in the dense retrieval run, at 2.25 GiB peak VRAM' },
       { value: '0', label: 'fabricated records: empty states render empty, and demo data never poses as real' },
     ],
@@ -82,13 +82,13 @@ export const projects: Project[] = [
     year: '2026',
     landmark: 'phishgcn',
     icon: ['sculk', 'sculk', 'sculk'],
-    lede: 'A phishing-page detector trained on Arachne’s captures. The biggest finding came before any model: most pages reported as phishing aren’t phishing pages by the time anyone looks.',
+    lede: 'A phishing-page detector trained on Arachne’s captures. The biggest finding came before any model: about half the pages reported as phishing aren’t phishing pages by the time anyone looks.',
     body: [
       'A feed says a URL is phishing; the page you fetch is often a takedown notice, a parked domain or a redirect. Train on those labels and the model learns the wrong thing, so I measured how wrong they are and trained around it.',
       'VIT’s IPR cell found the method patentable in a November 2026 search report, and the patent application is to be filed through VIT, so this page sticks to results.',
     ],
     stats: [
-      { value: '64.7%', label: 'of phishing-reported live captures were stand-ins, not phishing pages' },
+      { value: '51%', label: 'of successful captures of phishing-reported URLs in one October week showed no phishing page' },
       { value: '0.724', label: 'PR-AUC on a hand-audited test set, up from 0.614 trained on feed labels alone' },
       { value: '61.4%', label: 'recall at a 0.5% false-alarm target, at 79.4% precision' },
     ],
